@@ -33,7 +33,7 @@
 
 }
 .card li:hover{
-    color: blue;
+    color: rgb(255, 78, 13);
 }
 .box li{
     margin: 20px 0;
